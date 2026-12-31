@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Interview IQ | Question Recommender</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="brand">
+        <span class="logo">IQ</span>
+        <span>Interview<span class="highlight">IQ</span></span>
+    </div>
+
+    <span class="nav-tag">AI POWERED LEARNING</span>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">YOUR PERSONAL INTERVIEW COACH</span>
+
+            <h1>Prepare smarter.<br>
+                <span class="gradient-text">Perform better.</span>
+            </h1>
+
+            <p>
+                Test your knowledge, identify weak topics,
+                and receive personalized interview questions
+                based on your performance.
+            </p>
+
+            <div class="hero-stats">
+                <div>
+                    <strong id="totalQuestions">0</strong>
+                    <span>Questions</span>
+                </div>
+
+                <div>
+                    <strong id="answeredQuestions">0</strong>
+                    <span>Attempted</span>
+                </div>
+
+                <div>
+                    <strong id="progressPercent">0%</strong>
+                    <span>Progress</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-icon">🎯</div>
+    </section>
+
+    <section class="progress-section">
+        <div class="progress-heading">
+            <h3>Your learning progress</h3>
+            <span id="progressLabel">0 / 0 completed</span>
+        </div>
+
+        <div class="progress-track">
+            <div id="progressBar" class="progress-fill"></div>
+        </div>
+    </section>
+
+    <section class="quiz-section">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">KNOWLEDGE CHECK</span>
+                <h2>Practice Questions</h2>
+                <p>Think, reveal the answer, and rate yourself.</p>
+            </div>
+
+            <span class="live-tag">● LIVE QUIZ</span>
+        </div>
+
+        <div id="quiz" class="quiz-grid">
+            <p>Loading questions...</p>
+        </div>
+
+        <button id="go" class="recommend-btn">
+            ✨ Generate My Recommendations
+            <span>→</span>
+        </button>
+
+        <p class="hint">
+            Rate at least one question to generate your
+            personalized recommendations.
+        </p>
+
+    </section>
+
+    <section id="out" class="results-section"></section>
+
+</main>
+
+<footer>
+    <p>Interview IQ · Learn smarter, interview better 🚀</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
